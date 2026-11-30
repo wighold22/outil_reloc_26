@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<q:quakeml xmlns:q="http://quakeml.org/xmlns/quakeml/1.2" xmlns="http://quakeml.org/xmlns/bed/1.2">
+ <eventParameters publicID="smi:exemple/ep">
+  <event publicID="smi:exemple/event/ex20230036">
+   <preferredOriginID>smi:exemple/origin/0</preferredOriginID><preferredMagnitudeID>smi:exemple/mag/0</preferredMagnitudeID><preferredFocalMechanismID>smi:exemple/fm/0</preferredFocalMechanismID>
+   <type>earthquake</type><description><type>region name</type><text>Pyrénées centrales (exemple)</text></description>
+   <origin publicID="smi:exemple/origin/0"><time><value>2023-07-28T06:49:55.42Z</value></time><latitude><value>42.80304</value></latitude><longitude><value>0.65323</value></longitude>
+    <depth><value>12131</value><uncertainty>1440</uncertainty></depth><quality><standardError>0.125</standardError><azimuthalGap>119</azimuthalGap><usedPhaseCount>36</usedPhaseCount></quality>
+    <originUncertainty><horizontalUncertainty>620</horizontalUncertainty></originUncertainty><evaluationMode>manual</evaluationMode></origin>
+   <magnitude publicID="smi:exemple/mag/0"><mag><value>1.9</value></mag><type>ML</type></magnitude>
+   <focalMechanism publicID="smi:exemple/fm/0"><nodalPlanes><nodalPlane1><strike><value>111</value></strike><dip><value>63</value></dip><rake><value>-78</value></rake></nodalPlane1>
+    <nodalPlane2><strike><value>266</value></strike><dip><value>29</value></dip><rake><value>-112</value></rake></nodalPlane2></nodalPlanes></focalMechanism>
+  </event>
+  <event publicID="smi:exemple/event/ex20230068">
+   <preferredOriginID>smi:exemple/origin/1</preferredOriginID><preferredMagnitudeID>smi:exemple/mag/1</preferredMagnitudeID><preferredFocalMechanismID>smi:exemple/fm/1</preferredFocalMechanismID>
+   <type>earthquake</type><description><type>region name</type><text>Pyrénées centrales (exemple)</text></description>
+   <origin publicID="smi:exemple/origin/1"><time><value>2023-09-10T10:59:51.32Z</value></time><latitude><value>42.93023</value></latitude><longitude><value>0.39004</value></longitude>
+    <depth><value>12578</value><uncertainty>890</uncertainty></depth><quality><standardError>0.135</standardError><azimuthalGap>116</azimuthalGap><usedPhaseCount>29</usedPhaseCount></quality>
+    <originUncertainty><horizontalUncertainty>1180</horizontalUncertainty></originUncertainty><evaluationMode>manual</evaluationMode></origin>
+   <magnitude publicID="smi:exemple/mag/1"><mag><value>2.0</value></mag><type>ML</type></magnitude>
+   <focalMechanism publicID="smi:exemple/fm/1"><nodalPlanes><nodalPlane1><strike><value>99</value></strike><dip><value>56</value></dip><rake><value>-89</value></rake></nodalPlane1>
+    <nodalPlane2><strike><value>277</value></strike><dip><value>34</value></dip><rake><value>-91</value></rake></nodalPlane2></nodalPlanes></focalMechanism>
+  </event>
+  <event publicID="smi:exemple/event/ex20230073">
+   <preferredOriginID>smi:exemple/origin/2</preferredOriginID><preferredMagnitudeID>smi:exemple/mag/2</preferredMagnitudeID><preferredFocalMechanismID>smi:exemple/fm/2</preferredFocalMechanismID>
+   <type>earthquake</type><description><type>region name</type><text>Pyrénées centrales (exemple)</text></description>
+   <origin publicID="smi:exemple/origin/2"><time><value>2023-09-10T12:32:14.16Z</value></time><latitude><value>42.93837</value></latitude><longitude><value>0.39511</value></longitude>
+    <depth><value>8470</value><uncertainty>1120</uncertainty></depth><quality><standardError>0.208</standardError><azimuthalGap>118</azimuthalGap><usedPhaseCount>18</usedPhaseCount></quality>
+    <originUncertainty><horizontalUncertainty>1120</horizontalUncertainty></originUncertainty><evaluationMode>manual</evaluationMode></origin>
+   <magnitude publicID="smi:exemple/mag/2"><mag><value>2.0</value></mag><type>ML</type></magnitude>
+   <focalMechanism publicID="smi:exemple/fm/2"><nodalPlanes><nodalPlane1><strike><value>103</value></strike><dip><value>58</value></dip><rake><value>-90</value></rake></nodalPlane1>
+    <nodalPlane2><strike><value>283</value></strike><dip><value>32</value></dip><rake><value>-90</value></rake></nodalPlane2></nodalPlanes></focalMechanism>
+  </event>
+  <event publicID="smi:exemple/event/ex20230099">
+   <preferredOriginID>smi:exemple/origin/3</preferredOriginID><preferredMagnitudeID>smi:exemple/mag/3</preferredMagnitudeID><preferredFocalMechanismID>smi:exemple/fm/3</preferredFocalMechanismID>
+   <type>earthquake</type><description><type>region name</type><text>Pyrénées centrales (exemple)</text></description>
+   <origin publicID="smi:exemple/origin/3"><time><value>2023-09-11T03:19:26.71Z</value></time><latitude><value>42.95903</value></latitude><longitude><value>0.34517</value></longitude>
+    <depth><value>7084</value><uncertainty>610</uncertainty></depth><quality><standardError>0.292</standardError><azimuthalGap>90</azimuthalGap><usedPhaseCount>15</usedPhaseCount></quality>
+    <originUncertainty><horizontalUncertainty>330</horizontalUncertainty></originUncertainty><evaluationMode>manual</evaluationMode></origin>
+   <magnitude publicID="smi:exemple/mag/3"><mag><value>2.0</value></mag><type>ML</type></magnitude>
+   <focalMechanism publicID="smi:exemple/fm/3"><nodalPlanes><nodalPlane1><strike><value>97</value></strike><dip><value>55</value></dip><rake><value>-90</value></rake></nodalPlane1>
+    <nodalPlane2><strike><value>277</value></strike><dip><value>35</value></dip><rake><value>-90</value></rake></nodalPlane2></nodalPlanes></focalMechanism>
+  </event>
+  <event publicID="smi:exemple/event/ex20230106">
+   <preferredOriginID>smi:exemple/origin/4</preferredOriginID><preferredMagnitudeID>smi:exemple/mag/4</preferredMagnitudeID><preferredFocalMechanismID>smi:exemple/fm/4</preferredFocalMechanismID>
+   <type>earthquake</type><description><type>region name</type><text>Pyrénées centrales (exemple)</text></description>
+   <origin publicID="smi:exemple/origin/4"><time><value>2023-09-11T06:43:06.20Z</value></time><latitude><value>42.93604</value></latitude><longitude><value>0.35293</value></longitude>
+    <depth><value>8594</value><uncertainty>1200</uncertainty></depth><quality><standardError>0.051</standardError><azimuthalGap>57</azimuthalGap><usedPhaseCount>11</usedPhaseCount></quality>
+    <originUncertainty><horizontalUncertainty>500</horizontalUncertainty></originUncertainty><evaluationMode>manual</evaluationMode></origin>
+   <magnitude publicID="smi:exemple/mag/4"><mag><value>2.1</value></mag><type>ML</type></magnitude>
+   <focalMechanism publicID="smi:exemple/fm/4"><nodalPlanes><nodalPlane1><strike><value>110</value></strike><dip><value>60</value></dip><rake><value>-86</value></rake></nodalPlane1>
+    <nodalPlane2><strike><value>282</value></strike><dip><value>30</value></dip><rake><value>-97</value></rake></nodalPlane2></nodalPlanes></focalMechanism>
+  </event>
+  <event publicID="smi:exemple/event/ex20230130">
+   <preferredOriginID>smi:exemple/origin/5</preferredOriginID><preferredMagnitudeID>smi:exemple/mag/5</preferredMagnitudeID><preferredFocalMechanismID>smi:exemple/fm/5</preferredFocalMechanismID>
+   <type>earthquake</type><description><type>region name</type><text>Pyrénées centrales (exemple)</text></description>
+   <origin publicID="smi:exemple/origin/5"><time><value>2023-09-11T15:46:46.07Z</value></time><latitude><value>42.96538</value></latitude><longitude><value>0.29984</value></longitude>
+    <depth><value>8077</value><uncertainty>750</uncertainty></depth><quality><standardError>0.163</standardError><azimuthalGap>42</azimuthalGap><usedPhaseCount>38</usedPhaseCount></quality>
+    <originUncertainty><horizontalUncertainty>890</horizontalUncertainty></originUncertainty><evaluationMode>manual</evaluationMode></origin>
+   <magnitude publicID="smi:exemple/mag/5"><mag><value>2.1</value></mag><type>ML</type></magnitude>
+   <focalMechanism publicID="smi:exemple/fm/5"><nodalPlanes><nodalPlane1><strike><value>118</value></strike><dip><value>56</value></dip><rake><value>-88</value></rake></nodalPlane1>
+    <nodalPlane2><strike><value>294</value></strike><dip><value>34</value></dip><rake><value>-93</value></rake></nodalPlane2></nodalPlanes></focalMechanism>
+  </event>
+  <event publicID="smi:exemple/event/ex20230141">
+   <preferredOriginID>smi:exemple/origin/6</preferredOriginID><preferredMagnitudeID>smi:exemple/mag/6</preferredMagnitudeID><preferredFocalMechanismID>smi:exemple/fm/6</preferredFocalMechanismID>
+   <type>earthquake</type><description><type>region name</type><text>Pyrénées centrales (exemple)</text></description>
+   <origin publicID="smi:exemple/origin/6"><time><value>2023-09-11T19:17:19.37Z</value></time><latitude><value>42.94646</value></latitude><longitude><value>0.27507</value></longitude>
+    <depth><value>10114</value><uncertainty>1880</uncertainty></depth><quality><standardError>0.167</standardError><azimuthalGap>193</azimuthalGap><usedPhaseCount>15</usedPhaseCount></quality>
+    <originUncertainty><horizontalUncertainty>1150</horizontalUncertainty></originUncertainty><evaluationMode>manual</evaluationMode></origin>
+   <magnitude publicID="smi:exemple/mag/6"><mag><value>3.2</value></mag><type>ML</type></magnitude>
+   <focalMechanism publicID="smi:exemple/fm/6"><nodalPlanes><nodalPlane1><strike><value>112</value></strike><dip><value>57</value></dip><rake><value>-91</value></rake></nodalPlane1>
+    <nodalPlane2><strike><value>294</value></strike><dip><value>33</value></dip><rake><value>-88</value></rake></nodalPlane2></nodalPlanes></focalMechanism>
+  </event>
+  <event publicID="smi:exemple/event/ex20230164">
+   <preferredOriginID>smi:exemple/origin/7</preferredOriginID><preferredMagnitudeID>smi:exemple/mag/7</preferredMagnitudeID><preferredFocalMechanismID>smi:exemple/fm/7</preferredFocalMechanismID>
+   <type>earthquake</type><description><type>region name</type><text>Pyrénées centrales (exemple)</text></description>
+   <origin publicID="smi:exemple/origin/7"><time><value>2023-09-12T03:32:15.55Z</value></time><latitude><value>42.97327</value></latitude><longitude><value>0.32463</value></longitude>
+    <depth><value>7292</value><uncertainty>650</uncertainty></depth><quality><standardError>0.059</standardError><azimuthalGap>92</azimuthalGap><usedPhaseCount>33</usedPhaseCount></quality>
+    <originUncertainty><horizontalUncertainty>1460</horizontalUncertainty></originUncertainty><evaluationMode>manual</evaluationMode></origin>
+   <magnitude publicID="smi:exemple/mag/7"><mag><value>3.6</value></mag><type>ML</type></magnitude>
+   <focalMechanism publicID="smi:exemple/fm/7"><nodalPlanes><nodalPlane1><strike><value>112</value></strike><dip><value>60</value></dip><rake><value>-88</value></rake></nodalPlane1>
+    <nodalPlane2><strike><value>288</value></strike><dip><value>30</value></dip><rake><value>-93</value></rake></nodalPlane2></nodalPlanes></focalMechanism>
+  </event>
+  <event publicID="smi:exemple/event/ex20230166">
+   <preferredOriginID>smi:exemple/origin/8</preferredOriginID><preferredMagnitudeID>smi:exemple/mag/8</preferredMagnitudeID>
+   <type>earthquake</type><description><type>region name</type><text>Pyrénées centrales (exemple)</text></description>
+   <origin publicID="smi:exemple/origin/8"><time><value>2023-09-12T04:15:16.60Z</value></time><latitude><value>42.94617</value></latitude><longitude><value>0.27583</value></longitude>
+    <depth><value>11556</value><uncertainty>960</uncertainty></depth><quality><standardError>0.246</standardError><azimuthalGap>86</azimuthalGap><usedPhaseCount>38</usedPhaseCount></quality>
+    <originUncertainty><horizontalUncertainty>850</horizontalUncertainty></originUncertainty><evaluationMode>manual</evaluationMode></origin>
+   <magnitude publicID="smi:exemple/mag/8"><mag><value>2.0</value></mag><type>ML</type></magnitude>
+  </event>
+  <event publicID="smi:exemple/event/ex20230194">
+   <preferredOriginID>smi:exemple/origin/9</preferredOriginID><preferredMagnitudeID>smi:exemple/mag/9</preferredMagnitudeID>
+   <type>earthquake</type><description><type>region name</type><text>Pyrénées centrales (exemple)</text></description>
+   <origin publicID="smi:exemple/origin/9"><time><value>2023-09-12T19:36:53.28Z</value></time><latitude><value>42.95106</value></latitude><longitude><value>0.33194</value></longitude>
+    <depth><value>9352</value><uncertainty>1460</uncertainty></depth><quality><standardError>0.223</standardError><azimuthalGap>142</azimuthalGap><usedPhaseCount>11</usedPhaseCount></quality>
+    <originUncertainty><horizontalUncertainty>770</horizontalUncertainty></originUncertainty><evaluationMode>manual</evaluationMode></origin>
+   <magnitude publicID="smi:exemple/mag/9"><mag><value>3.4</value></mag><type>ML</type></magnitude>
+  </event>
+  <event publicID="smi:exemple/event/ex20230205">
+   <preferredOriginID>smi:exemple/origin/10</preferredOriginID><preferredMagnitudeID>smi:exemple/mag/10</preferredMagnitudeID>
+   <type>earthquake</type><description><type>region name</type><text>Pyrénées centrales (exemple)</text></description>
+   <origin publicID="smi:exemple/origin/10"><time><value>2023-09-12T23:36:05.73Z</value></time><latitude><value>42.95705</value></latitude><longitude><value>0.28889</value></longitude>
+    <depth><value>8973</value><uncertainty>1270</uncertainty></depth><quality><standardError>0.15</standardError><azimuthalGap>76</azimuthalGap><usedPhaseCount>32</usedPhaseCount></quality>
+    <originUncertainty><horizontalUncertainty>560</horizontalUncertainty></originUncertainty><evaluationMode>manual</evaluationMode></origin>
+   <magnitude publicID="smi:exemple/mag/10"><mag><value>1.9</value></mag><type>ML</type></magnitude>
+  </event>
+  <event publicID="smi:exemple/event/ex20230361">
+   <preferredOriginID>smi:exemple/origin/11</preferredOriginID><preferredMagnitudeID>smi:exemple/mag/11</preferredMagnitudeID>
+   <type>earthquake</type><description><type>region name</type><text>Pyrénées centrales (exemple)</text></description>
+   <origin publicID="smi:exemple/origin/11"><time><value>2023-09-17T09:57:58.70Z</value></time><latitude><value>42.96339</value></latitude><longitude><value>0.27715</value></longitude>
+    <depth><value>10466</value><uncertainty>1720</uncertainty></depth><quality><standardError>0.217</standardError><azimuthalGap>43</azimuthalGap><usedPhaseCount>37</usedPhaseCount></quality>
+    <originUncertainty><horizontalUncertainty>450</horizontalUncertainty></originUncertainty><evaluationMode>manual</evaluationMode></origin>
+   <magnitude publicID="smi:exemple/mag/11"><mag><value>2.3</value></mag><type>ML</type></magnitude>
+  </event>
+  <event publicID="smi:exemple/event/ex20230363">
+   <preferredOriginID>smi:exemple/origin/12</preferredOriginID><preferredMagnitudeID>smi:exemple/mag/12</preferredMagnitudeID>
+   <type>earthquake</type><description><type>region name</type><text>Pyrénées centrales (exemple)</text></description>
+   <origin publicID="smi:exemple/origin/12"><time><value>2023-09-17T11:10:43.48Z</value></time><latitude><value>42.95815</value></latitude><longitude><value>0.32578</value></longitude>
+    <depth><value>4841</value><uncertainty>510</uncertainty></depth><quality><standardError>0.238</standardError><azimuthalGap>91</azimuthalGap><usedPhaseCount>24</usedPhaseCount></quality>
+    <originUncertainty><horizontalUncertainty>960</horizontalUncertainty></originUncertainty><evaluationMode>manual</evaluationMode></origin>
+   <magnitude publicID="smi:exemple/mag/12"><mag><value>2.8</value></mag><type>ML</type></magnitude>
+  </event>
+  <event publicID="smi:exemple/event/ex20230365">
+   <preferredOriginID>smi:exemple/origin/13</preferredOriginID><preferredMagnitudeID>smi:exemple/mag/13</preferredMagnitudeID>
+   <type>earthquake</type><description><type>region name</type><text>Pyrénées centrales (exemple)</text></description>
+   <origin publicID="smi:exemple/origin/13"><time><value>2023-09-17T14:37:50.91Z</value></time><latitude><value>42.93725</value></latitude><longitude><value>0.40931</value></longitude>
+    <depth><value>10263</value><uncertainty>1030</uncertainty></depth><quality><standardError>0.284</standardError><azimuthalGap>119</azimuthalGap><usedPhaseCount>23</usedPhaseCount></quality>
+    <originUncertainty><horizontalUncertainty>970</horizontalUncertainty></originUncertainty><evaluationMode>manual</evaluationMode></origin>
+   <magnitude publicID="smi:exemple/mag/13"><mag><value>2.1</value></mag><type>ML</type></magnitude>
+  </event>
+  <event publicID="smi:exemple/event/ex20230371">
+   <preferredOriginID>smi:exemple/origin/14</preferredOriginID><preferredMagnitudeID>smi:exemple/mag/14</preferredMagnitudeID>
+   <type>earthquake</type><description><type>region name</type><text>Pyrénées centrales (exemple)</text></description>
+   <origin publicID="smi:exemple/origin/14"><time><value>2023-09-17T21:35:00.97Z</value></time><latitude><value>42.94966</value></latitude><longitude><value>0.39322</value></longitude>
+    <depth><value>5093</value><uncertainty>1400</uncertainty></depth><quality><standardError>0.132</standardError><azimuthalGap>85</azimuthalGap><usedPhaseCount>14</usedPhaseCount></quality>
+    <originUncertainty><horizontalUncertainty>550</horizontalUncertainty></originUncertainty><evaluationMode>manual</evaluationMode></origin>
+   <magnitude publicID="smi:exemple/mag/14"><mag><value>2.6</value></mag><type>ML</type></magnitude>
+  </event>
+  <event publicID="smi:exemple/event/ex20230372">
+   <preferredOriginID>smi:exemple/origin/15</preferredOriginID><preferredMagnitudeID>smi:exemple/mag/15</preferredMagnitudeID>
+   <type>earthquake</type><description><type>region name</type><text>Pyrénées centrales (exemple)</text></description>
+   <origin publicID="smi:exemple/origin/15"><time><value>2023-09-17T22:33:31.09Z</value></time><latitude><value>42.91447</value></latitude><longitude><value>0.40485</value></longitude>
+    <depth><value>11727</value><uncertainty>790</uncertainty></depth><quality><standardError>0.23</standardError><azimuthalGap>166</azimuthalGap><usedPhaseCount>27</usedPhaseCount></quality>
+    <originUncertainty><horizontalUncertainty>610</horizontalUncertainty></originUncertainty><evaluationMode>manual</evaluationMode></origin>
+   <magnitude publicID="smi:exemple/mag/15"><mag><value>2.2</value></mag><type>ML</type></magnitude>
+  </event>
+  <event publicID="smi:exemple/event/ex20230404">
+   <preferredOriginID>smi:exemple/origin/16</preferredOriginID><preferredMagnitudeID>smi:exemple/mag/16</preferredMagnitudeID>
+   <type>earthquake</type><description><type>region name</type><text>Pyrénées centrales (exemple)</text></description>
+   <origin publicID="smi:exemple/origin/16"><time><value>2023-09-19T07:03:06.44Z</value></time><latitude><value>42.96423</value></latitude><longitude><value>0.33828</value></longitude>
+    <depth><value>4530</value><uncertainty>1090</uncertainty></depth><quality><standardError>0.277</standardError><azimuthalGap>187</azimuthalGap><usedPhaseCount>34</usedPhaseCount></quality>
+    <originUncertainty><horizontalUncertainty>440</horizontalUncertainty></originUncertainty><evaluationMode>manual</evaluationMode></origin>
+   <magnitude publicID="smi:exemple/mag/16"><mag><value>2.0</value></mag><type>ML</type></magnitude>
+  </event>
+  <event publicID="smi:exemple/event/ex20230413">
+   <preferredOriginID>smi:exemple/origin/17</preferredOriginID><preferredMagnitudeID>smi:exemple/mag/17</preferredMagnitudeID>
+   <type>earthquake</type><description><type>region name</type><text>Pyrénées centrales (exemple)</text></description>
+   <origin publicID="smi:exemple/origin/17"><time><value>2023-09-19T17:42:12.72Z</value></time><latitude><value>42.94042</value></latitude><longitude><value>0.41114</value></longitude>
+    <depth><value>4525</value><uncertainty>1130</uncertainty></depth><quality><standardError>0.197</standardError><azimuthalGap>117</azimuthalGap><usedPhaseCount>10</usedPhaseCount></quality>
+    <originUncertainty><horizontalUncertainty>1030</horizontalUncertainty></originUncertainty><evaluationMode>manual</evaluationMode></origin>
+   <magnitude publicID="smi:exemple/mag/17"><mag><value>2.3</value></mag><type>ML</type></magnitude>
+  </event>
+  <event publicID="smi:exemple/event/ex20230458">
+   <preferredOriginID>smi:exemple/origin/18</preferredOriginID><preferredMagnitudeID>smi:exemple/mag/18</preferredMagnitudeID>
+   <type>earthquake</type><description><type>region name</type><text>Pyrénées centrales (exemple)</text></description>
+   <origin publicID="smi:exemple/origin/18"><time><value>2023-09-22T13:39:17.81Z</value></time><latitude><value>42.94945</value></latitude><longitude><value>0.37511</value></longitude>
+    <depth><value>8007</value><uncertainty>1100</uncertainty></depth><quality><standardError>0.29</standardError><azimuthalGap>200</azimuthalGap><usedPhaseCount>13</usedPhaseCount></quality>
+    <originUncertainty><horizontalUncertainty>690</horizontalUncertainty></originUncertainty><evaluationMode>manual</evaluationMode></origin>
+   <magnitude publicID="smi:exemple/mag/18"><mag><value>2.5</value></mag><type>ML</type></magnitude>
+  </event>
+  <event publicID="smi:exemple/event/ex20230466">
+   <preferredOriginID>smi:exemple/origin/19</preferredOriginID><preferredMagnitudeID>smi:exemple/mag/19</preferredMagnitudeID>
+   <type>earthquake</type><description><type>region name</type><text>Pyrénées centrales (exemple)</text></description>
+   <origin publicID="smi:exemple/origin/19"><time><value>2023-09-23T09:57:22.32Z</value></time><latitude><value>42.97033</value></latitude><longitude><value>0.32587</value></longitude>
+    <depth><value>10157</value><uncertainty>580</uncertainty></depth><quality><standardError>0.051</standardError><azimuthalGap>121</azimuthalGap><usedPhaseCount>30</usedPhaseCount></quality>
+    <originUncertainty><horizontalUncertainty>610</horizontalUncertainty></originUncertainty><evaluationMode>manual</evaluationMode></origin>
+   <magnitude publicID="smi:exemple/mag/19"><mag><value>2.5</value></mag><type>ML</type></magnitude>
+  </event>
+  <event publicID="smi:exemple/event/ex20230476">
+   <preferredOriginID>smi:exemple/origin/20</preferredOriginID><preferredMagnitudeID>smi:exemple/mag/20</preferredMagnitudeID>
+   <type>earthquake</type><description><type>region name</type><text>Pyrénées centrales (exemple)</text></description>
+   <origin publicID="smi:exemple/origin/20"><time><value>2023-09-24T12:18:41.13Z</value></time><latitude><value>42.93982</value></latitude><longitude><value>0.39194</value></longitude>
+    <depth><value>9692</value><uncertainty>1680</uncertainty></depth><quality><standardError>0.127</standardError><azimuthalGap>149</azimuthalGap><usedPhaseCount>18</usedPhaseCount></quality>
+    <originUncertainty><horizontalUncertainty>620</horizontalUncertainty></originUncertainty><evaluationMode>manual</evaluationMode></origin>
+   <magnitude publicID="smi:exemple/mag/20"><mag><value>2.1</value></mag><type>ML</type></magnitude>
+  </event>
+  <event publicID="smi:exemple/event/ex20230488">
+   <preferredOriginID>smi:exemple/origin/21</preferredOriginID><preferredMagnitudeID>smi:exemple/mag/21</preferredMagnitudeID>
+   <type>earthquake</type><description><type>region name</type><text>Pyrénées centrales (exemple)</text></description>
+   <origin publicID="smi:exemple/origin/21"><time><value>2023-09-25T04:11:52.48Z</value></time><latitude><value>42.93649</value></latitude><longitude><value>0.38316</value></longitude>
+    <depth><value>11783</value><uncertainty>530</uncertainty></depth><quality><standardError>0.253</standardError><azimuthalGap>155</azimuthalGap><usedPhaseCount>32</usedPhaseCount></quality>
+    <originUncertainty><horizontalUncertainty>460</horizontalUncertainty></originUncertainty><evaluationMode>manual</evaluationMode></origin>
+   <magnitude publicID="smi:exemple/mag/21"><mag><value>2.7</value></mag><type>ML</type></magnitude>
+  </event>
+  <event publicID="smi:exemple/event/ex20230517">
+   <preferredOriginID>smi:exemple/origin/22</preferredOriginID><preferredMagnitudeID>smi:exemple/mag/22</preferredMagnitudeID>
+   <type>earthquake</type><description><type>region name</type><text>Pyrénées centrales (exemple)</text></description>
+   <origin publicID="smi:exemple/origin/22"><time><value>2023-10-01T17:30:50.24Z</value></time><latitude><value>42.96569</value></latitude><longitude><value>0.33814</value></longitude>
+    <depth><value>6983</value><uncertainty>1290</uncertainty></depth><quality><standardError>0.125</standardError><azimuthalGap>178</azimuthalGap><usedPhaseCount>27</usedPhaseCount></quality>
+    <originUncertainty><horizontalUncertainty>1170</horizontalUncertainty></originUncertainty><evaluationMode>manual</evaluationMode></origin>
+   <magnitude publicID="smi:exemple/mag/22"><mag><value>2.4</value></mag><type>ML</type></magnitude>
+  </event>
+  <event publicID="smi:exemple/event/ex20230520">
+   <preferredOriginID>smi:exemple/origin/23</preferredOriginID><preferredMagnitudeID>smi:exemple/mag/23</preferredMagnitudeID>
+   <type>earthquake</type><description><type>region name</type><text>Pyrénées centrales (exemple)</text></description>
+   <origin publicID="smi:exemple/origin/23"><time><value>2023-10-02T09:31:54.06Z</value></time><latitude><value>42.96697</value></latitude><longitude><value>0.33441</value></longitude>
+    <depth><value>9448</value><uncertainty>2370</uncertainty></depth><quality><standardError>0.095</standardError><azimuthalGap>175</azimuthalGap><usedPhaseCount>13</usedPhaseCount></quality>
+    <originUncertainty><horizontalUncertainty>1490</horizontalUncertainty></originUncertainty><evaluationMode>manual</evaluationMode></origin>
+   <magnitude publicID="smi:exemple/mag/23"><mag><value>2.2</value></mag><type>ML</type></magnitude>
+  </event>
+  <event publicID="smi:exemple/event/ex20240591">
+   <preferredOriginID>smi:exemple/origin/24</preferredOriginID><preferredMagnitudeID>smi:exemple/mag/24</preferredMagnitudeID>
+   <type>earthquake</type><description><type>region name</type><text>Pyrénées centrales (exemple)</text></description>
+   <origin publicID="smi:exemple/origin/24"><time><value>2024-11-07T11:50:50.12Z</value></time><latitude><value>43.04881</value></latitude><longitude><value>0.27787</value></longitude>
+    <depth><value>4004</value><uncertainty>2170</uncertainty></depth><quality><standardError>0.235</standardError><azimuthalGap>41</azimuthalGap><usedPhaseCount>32</usedPhaseCount></quality>
+    <originUncertainty><horizontalUncertainty>1000</horizontalUncertainty></originUncertainty><evaluationMode>manual</evaluationMode></origin>
+   <magnitude publicID="smi:exemple/mag/24"><mag><value>2.4</value></mag><type>ML</type></magnitude>
+  </event>
+ </eventParameters>
+</q:quakeml>

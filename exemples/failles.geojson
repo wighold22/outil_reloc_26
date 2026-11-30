@@ -1,0 +1,369 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "Fault_name": "Faille de l'Exemple",
+    "ID": "EX_1",
+    "Fault_System": "Système Exemple",
+    "Source": "données synthétiques",
+    "Kinematics": "N",
+    "Strike": 110,
+    "Dip": 60,
+    "DipDir": "SSW",
+    "Length": 14,
+    "Trace_rep": 1
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      0.28945,
+      43.01229
+     ],
+     [
+      0.31183,
+      43.00471
+     ],
+     [
+      0.33488,
+      42.99847
+     ],
+     [
+      0.35741,
+      42.9912
+     ],
+     [
+      0.38177,
+      42.98759
+     ],
+     [
+      0.40442,
+      42.98055
+     ],
+     [
+      0.42745,
+      42.97428
+     ],
+     [
+      0.4506,
+      42.96824
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Fault_name": "Faille du Col",
+    "ID": "EX_2",
+    "Fault_System": "Système Exemple",
+    "Source": "données synthétiques",
+    "Kinematics": "N",
+    "Strike": 95,
+    "Dip": 55,
+    "DipDir": "S",
+    "Length": 18,
+    "Trace_rep": 1
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      0.05561,
+      43.0476
+     ],
+     [
+      0.08707,
+      43.04542
+     ],
+     [
+      0.11835,
+      43.04179
+     ],
+     [
+      0.14983,
+      43.03979
+     ],
+     [
+      0.1816,
+      43.04027
+     ],
+     [
+      0.21278,
+      43.03582
+     ],
+     [
+      0.24426,
+      43.03385
+     ],
+     [
+      0.27571,
+      43.03161
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Fault_name": "Chevauchement Sud",
+    "ID": "EX_3",
+    "Fault_System": "Système Exemple",
+    "Source": "données synthétiques",
+    "Kinematics": "R",
+    "Strike": 125,
+    "Dip": 40,
+    "DipDir": "NE",
+    "Length": 10,
+    "Trace_rep": 1
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      0.44671,
+      42.90342
+     ],
+     [
+      0.46107,
+      42.89603
+     ],
+     [
+      0.47459,
+      42.88776
+     ],
+     [
+      0.49082,
+      42.88233
+     ],
+     [
+      0.50431,
+      42.87403
+     ],
+     [
+      0.51867,
+      42.86665
+     ],
+     [
+      0.53435,
+      42.86064
+     ],
+     [
+      0.54745,
+      42.85193
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Fault_name": "Faille de la Vallée",
+    "ID": "EX_4",
+    "Fault_System": "Système Exemple",
+    "Source": "données synthétiques",
+    "Kinematics": "N/SS-D",
+    "Strike": 40,
+    "Dip": 70,
+    "DipDir": "SE",
+    "Length": 9,
+    "Trace_rep": 1
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      0.56062,
+      43.02666
+     ],
+     [
+      0.56887,
+      43.03668
+     ],
+     [
+      0.58275,
+      43.04325
+     ],
+     [
+      0.59145,
+      43.053
+     ],
+     [
+      0.59962,
+      43.06308
+     ],
+     [
+      0.61101,
+      43.07117
+     ],
+     [
+      0.62265,
+      43.07912
+     ],
+     [
+      0.63056,
+      43.08936
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Fault_name": "Chevauchement Nord",
+    "ID": "EX_5",
+    "Fault_System": "Système Exemple",
+    "Source": "données synthétiques",
+    "Kinematics": "R",
+    "Strike": 100,
+    "Dip": 45,
+    "DipDir": "N",
+    "Length": 16,
+    "Trace_rep": 1
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -0.01716,
+      42.85435
+     ],
+     [
+      0.01061,
+      42.85125
+     ],
+     [
+      0.03873,
+      42.84962
+     ],
+     [
+      0.06516,
+      42.84095
+     ],
+     [
+      0.09387,
+      42.84176
+     ],
+     [
+      0.12089,
+      42.83554
+     ],
+     [
+      0.14884,
+      42.83319
+     ],
+     [
+      0.17641,
+      42.82924
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Fault_name": "",
+    "ID": "EX_6",
+    "Fault_System": "Système Exemple",
+    "Source": "données synthétiques",
+    "Kinematics": "SS-S",
+    "Strike": 80,
+    "Dip": 85,
+    "DipDir": "",
+    "Length": 7,
+    "Trace_rep": 1
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      0.33264,
+      43.10468
+     ],
+     [
+      0.34427,
+      43.1082
+     ],
+     [
+      0.35712,
+      43.10662
+     ],
+     [
+      0.36854,
+      43.11104
+     ],
+     [
+      0.38019,
+      43.11444
+     ],
+     [
+      0.39238,
+      43.11563
+     ],
+     [
+      0.40466,
+      43.11646
+     ],
+     [
+      0.41731,
+      43.11573
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Fault_name": "",
+    "ID": "EX_7",
+    "Fault_System": "Système Exemple",
+    "Source": "données synthétiques",
+    "Kinematics": "",
+    "Strike": "",
+    "Dip": "",
+    "DipDir": "",
+    "Length": 4,
+    "Trace_rep": 0
+   },
+   "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       0.26546,
+       42.92015
+      ],
+      [
+       0.28099,
+       42.91632
+      ],
+      [
+       0.29623,
+       42.91191
+      ],
+      [
+       0.31164,
+       42.90784
+      ]
+     ],
+     [
+      [
+       0.30839,
+       42.91022
+      ],
+      [
+       0.32553,
+       42.90525
+      ],
+      [
+       0.34283,
+       42.9006
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

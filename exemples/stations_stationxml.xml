@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FDSNStationXML xmlns="http://www.fdsn.org/xml/station/1" schemaVersion="1.1">
+ <Source>exemple</Source><Created>2024-11-26T00:00:00</Created>
+ <Network code="XZ" startDate="2020-01-01T00:00:00">
+  <Station code="EXA1" startDate="2020-01-01T00:00:00"><Latitude>42.99641</Latitude><Longitude>0.35000</Longitude><Elevation>918</Elevation><Site><Name>Site EXA1 (exemple)</Name></Site></Station>
+  <Station code="EXA2" startDate="2020-01-01T00:00:00"><Latitude>43.08845</Latitude><Longitude>0.50872</Longitude><Elevation>1931</Elevation><Site><Name>Site EXA2 (exemple)</Name></Site></Station>
+  <Station code="EXA3" startDate="2020-01-01T00:00:00"><Latitude>42.98474</Latitude><Longitude>0.61917</Longitude><Elevation>767</Elevation><Site><Name>Site EXA3 (exemple)</Name></Site></Station>
+  <Station code="EXA4" startDate="2020-01-01T00:00:00"><Latitude>42.88275</Latitude><Longitude>0.50913</Longitude><Elevation>1385</Elevation><Site><Name>Site EXA4 (exemple)</Name></Site></Station>
+  <Station code="EXA5" startDate="2020-01-01T00:00:00"><Latitude>42.88867</Latitude><Longitude>0.38050</Longitude><Elevation>2106</Elevation><Site><Name>Site EXA5 (exemple)</Name></Site></Station>
+  <Station code="EXA6" startDate="2020-01-01T00:00:00"><Latitude>42.76806</Latitude><Longitude>0.25953</Longitude><Elevation>1359</Elevation><Site><Name>Site EXA6 (exemple)</Name></Site></Station>
+  <Station code="EXA7" startDate="2020-01-01T00:00:00"><Latitude>42.87056</Latitude><Longitude>0.16202</Longitude><Elevation>768</Elevation><Site><Name>Site EXA7 (exemple)</Name></Site></Station>
+  <Station code="EXA8" startDate="2020-01-01T00:00:00"><Latitude>42.96069</Latitude><Longitude>0.26719</Longitude><Elevation>1159</Elevation><Site><Name>Site EXA8 (exemple)</Name></Site></Station>
+  <Station code="EXA9" startDate="2020-01-01T00:00:00"><Latitude>43.06270</Latitude><Longitude>0.22080</Longitude><Elevation>2205</Elevation><Site><Name>Site EXA9 (exemple)</Name></Site></Station>
+ </Network>
+ <Network code="FR" startDate="2020-01-01T00:00:00">
+  <Station code="EXFR1" startDate="2020-01-01T00:00:00"><Latitude>43.05792</Latitude><Longitude>-0.11689</Longitude><Elevation>820</Elevation><Site><Name>Site EXFR1 (exemple)</Name></Site></Station>
+  <Station code="EXFR2" startDate="2020-01-01T00:00:00"><Latitude>42.75215</Latitude><Longitude>0.78003</Longitude><Elevation>1450</Elevation><Site><Name>Site EXFR2 (exemple)</Name></Site></Station>
+  <Station code="EXFR3" startDate="2020-01-01T00:00:00"><Latitude>43.21980</Latitude><Longitude>0.41143</Longitude><Elevation>640</Elevation><Site><Name>Site EXFR3 (exemple)</Name></Site></Station>
+ </Network>
+</FDSNStationXML>
