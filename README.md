@@ -79,7 +79,7 @@ Familles TM :
 time,famille
 2024-03-01T12:00:04.75,17
 ```
-Failles : GeoJSON (`LineString` ou `MultiLineString`) avec les propriétés `Fault_name`, `ID`, `Fault_System`, `Source`, `Kinematics`, `Strike`, `Dip`, `DipDir`, `Length`, `Trace_rep` (modèle SEFPAF).
+Failles : GeoJSON (`LineString` ou `MultiLineString`) avec les propriétés `Fault_name`, `ID`, `Fault_System`, `Source`, `Kinematics`, `Strike`, `Dip`, `DipDir`, `Length`, `Trace_rep` (modèle SEFPAF (Mobray et al. 2026)).
 
 ---
 
