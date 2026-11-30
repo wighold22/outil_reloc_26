@@ -141,7 +141,7 @@ Le dossier [`exemples/`](exemples/) contient un jeu de données **synthétique**
 
 ## Licence
 
-À compléter (par exemple MIT ou CeCILL-B) avant de rendre le dépôt public.
+À compléter (par exemple MIT ou CeCILL-B) avant de rendre le dépôt trop publique ????
 
 ---
 
